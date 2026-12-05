@@ -1,0 +1,322 @@
+[NAME] zīmju_valoda
+latvija zīmju_valoda
+es mācīties zīmju_valoda
+es nedaudz zināt zīmju_valoda
+vai tu lietot zīmju_valoda
+komunikācija latvija zīmju_valoda
+latvija nedzirdīgs savienība
+nedzirdīgs un vājdzirdīgs cilvēki
+latvija ir 2000 nedzirdīgs un vairāk_nekā 30 1000 vājdzirdīgs
+
+zīmju_valoda tulks
+vai vajadzēt izsaukt zīmju_valoda tulks cilvēks
+teksta_telefons izmantot nedzirdīgs cilvēki
+es izmantot teksta_telefons
+tikai ar teksta_telefons
+
+veselība
+es justies veselība
+pirms 2 nedēļa bija veselība
+ģimene viss ir veselība
+[NAME] nav veselība
+dzīve cilvēks
+mans nav sūdzība es justies labs
+vai tavs ir vēl kāds sūdzība
+
+vai temperatūra_veselība ir
+zems ķermenis temperatūra_veselība
+tavs ir augsts temperatūra_veselība
+labs temperatūra_veselība cilvēks nekas slikts
+mans ir auksts
+mans ir karsts
+mans ir nedaudz temperatūra_veselība
+mans ļoti augsts temperatūra_veselība justies slikts
+mans temperatūra_veselība ir [NUM]
+šodien rīts temperatūra_veselība bija [NUM]
+šodien rīts bija 30 7 un 2
+mans ir augsts asinsspiediens
+ar augsts asinsspiediens
+
+cilvēki bija panika
+kā palīdzība cilvēks ja viņš ir panika negadījums
+panika negadījums ir akūts izmisis apstāklis
+panika negadījums laiks asinsspiediens varēt īslaicīgs augsts
+panika negadījums varēt būt 10 līdz 30 minūte ilgs
+cik ilgs ir trauksme
+panika simptoms
+kas radīt trauksme
+reakcija uz stress
+emocionāls reakcija ir dažreiz
+ātrs reakcija varēt glābt dzīve
+alerģija reakcija varēt parādīt dažreiz minūte laiks
+vai tu ir kāds alerģija
+mans ir alerģija pret suns
+esmu alerģija pret savs māja dzīvnieks
+
+redzēt pasliktināties
+viņš ir tuvs redzēt
+tāls redzēt cilvēki skaidrs redzēt tāls
+es žēl lauzt savs brilles
+[NAME] vajadzēt tumšs brilles
+es gribēt pasūtīt brilles
+brilles cena ir augsts
+brilles vajadzēt būt liels bet cena mazs
+brilles ir melns traips
+sargāt brilles
+acis un seja sargāt priekšmets
+virs acis atrasties uzacis
+
+skaists kopt pakalpojums
+uzacis svarīgs ķermenis daļa kas piešķirt seja daba skaists
+
+abi ārstēt
+tavs ir vajadzēt ārstēt
+
+vai tu esmu grūtniecība
+kā varēt zināt vai sieviete ir grūtniecība
+vai tavs esmu grūtniecība cilvēks
+plānot grūtniecība
+vingrošana grūtniecība cilvēki
+kā grūtniecība cilvēks teikt vajadzēt
+rīga dzimt māja šodien nedēļa 2 ģimene gaidīt dvīnis
+piedāvāt pirms dzimt atvaļinājums arī pēc dzimt atvaļinājums
+
+es esmu slims
+es esmu slims cilvēks
+es esmu slims negadījums
+es esmu saaukstēšanās
+mans dēls ir saaukstēšanās
+[NAME] [NAME] ir slims negadījums
+vai [NAME] ir nopietns slims negadījums
+vai tas ir nopietns slims negadījums
+kāds ir slims negadījums simptoms
+es nē justies veselība
+vai tavs ir klepus un iesnas
+jā mans ir klepus
+nē mans nav iesnas
+tikai nedaudz klepus bet iesnas nav
+ilgs klepus jau ilgs 5 nedēļa
+tas ir akūts slims negadījums
+vai tu sen reize esmu slims ar sirds vai plaušas slims
+pirms 4 gads mans bija sirds negadījums
+dažreiz cilvēki ir epilepsija
+ko darīt epilepsija gadījums
+epilepsija negadījums parasts ir īss
+grūts redzēt nākotne rezultāts
+rezultāts būt -
+vai esmu apjukums
+
+ķermenis daļa
+rokas un kāja
+galvenais cilvēks orgāns
+mans ir sauss seja āda
+seja āda izsitumi arī uz rokas
+izsitumi viss ķermenis
+ko darīt ar sauss āda uz rokas
+mans sāpēt galva un kakls
+es justies ka mans ir sauss kakls
+kakls sāpēt un tas ārstēt veids
+[NAME] ļoti sāpēt galva
+es nokrist un sasist galva
+es paklupt un sasist galva
+bērni paklupt un sasist abi kāja
+parādīt sasist vieta
+kur vieta sasist
+galvassāpes
+galvassāpes veids un tas novērst
+dažreiz justies sāpēt krūtis
+esmu sasist celis
+viņš sasist celis
+es varbūt esmu lauzt kāja
+es varbūt izmežģīt kreiss kāja potīte
+mans ir izmežģīt vai lauzt
+lauzt kauls un izmežģīt potīte
+novērst trūkums
+lūdzu mainīt mans pārsējs
+vai ir vajadzēt jauns pārsējs
+lūdzu redzēt tas augonis
+noņemt asinis
+
+asinis grupa
+kopumā ir 4 asinis grupa
+tavs asinis grupa ir a b a b vai 0
+asinis grupa a + a - b + b - a b + a b - [NUM] + un [NUM] -
+mērķis grupa
+
+jūs asiņošana
+nē bojājums nervi
+smadzenes satricinājums
+
+labs daba vēzis ļauns daba vēzis
+
+holesterīns ir priekšmets kas ir ražot aknas
+aknas ir 1 no liels un svarīgs orgāns mūsu ķermenis
+aknas veikt daudz un svarīgs pienākums tīrīšana asinis no kaitīgs priekšmets klātiene priekšmets samainīt palīdzība kontrole asinis [NAME] un cukurs pamats asinis
+aknas veselība liels ietekmēt ēst un dzīve veids
+ir ļoti svarīgs rūpēties par aknas veselība izvēlēties veselība ēst un aktīvs dzīve veids
+kā saprast vai ir nav aknas problēma
+bieži aknas slims attīstība lēns un simptoms radīt tikai tad kad aknas jau ir ļoti bojājums
+jā būt uzmanība ja radīt piemēram dzeltens acis vai āda bieži zils un asiņošana tumšs urīns pēda vai potīte augonis
+varēt būt arī prāts mainīt piemēram miegains vai apjukums
+tas simptoms varēt parādīt uz nopietns aknas bojājums obligāts jā apmeklēt pie ārsts
+kāds ir bieži aknas slims
+dažreiz no izplatīt aknas slims ir aknas taukains tas radīt no taukains uzkrājums aknas žults akmens kas traucēt žults process un indīgs bojājums ko radīt pārmērīgs alkohols vai zāles lietot
+izplatīt slims ir arī [NAME] kas ir infekcija slims [NAME] kas ir hronisks un [NAME] aknas bojājums un aknas vēzis kas varēt būt gan labs daba gan ļauns daba
+kā pārbaude aknas veselība
+lai pārbaude aknas veselība ārsts varēt piedāvāt veikt asinis pārbaude un [NAME]
+asinis pārbaude palīdzība vērts aknas apstāklis un teikt vai vajadzēt ārstēt vai dzīve veids mainīt
+kā uzlabot aknas veselība
+lai uzlabot veselība jā ierobežojums alkohols lietot jo tas ir 1 no galvenais aknas bojājums cēlonis
+jā izvairīties no pārmērīgs zāles lietot jo dažreiz pret slims un pret negadījums zāles varēt būt kaitīgs aknas
+veselība ēst un fizisks aktīvs palīdzība uzturēt aknas labs apstāklis
+dažreiz ēst priekšmets palīdzība aknas piemēram avokado samazināt slikts taukains asinis bet kafija mazināt [NAME] vēzis un [NAME] risks
+greipfrūts olīva eļļa un mellene arī veicināt aknas pienākums un sargāt tas no bojājums
+ingvers [NAME] un [NAME] veicināt labs aknas process
+aknas ir īpašs tas varēt atjaunot
+atšķirība no daudz cits orgāns aknas iespējams atjaunot ja ievērot veselība dzīve veids un ēst regulāri iekļaut aknas draugs ēst priekšmets
+rūpēties par savs aknas izvēlēties veselība ēst un ierobežojums kaitīgs tradīcija
+
+daudz cilvēki nezināt ļoti svarīgs informācija
+cilvēki no 40 līdz 60 5 gads vecs varēt pārbaude sirds veselība bezmaksas
+vajadzēt tikai apmeklēt ģimene ārsts
+pārbaude varēt konstatēt sirds un asinsvads risks
+pārbaude veikt no [NUM] gads vecs 1 reize 5 gads piemēram [NUM] [NUM] [NUM] [NUM] [NUM] un [NUM] vecs
+apmeklēt ģimene ārsts apvienot informācija par slims cilvēks slims tradīcija piemēram smēķēšana pārbaude asinsspiediens rēķināt ķermenis svars numurs teikt holesterīns pamats uzklausīt sirds vērts elektrība kardioloģija 
+pēc sirds veselība vērts ģimene ārsts piedāvāt apmeklēt vēl cits papildus pārbaude piemēram sirds veselība pārbaude uz speciāls velosipēds saukt [NAME]
+dažreiz cilvēki papildus pārbaude nevajadzēt cits cilvēki jā apmeklēt vairāk ārsts cilvēki
+pēc ārsts piedāvāt kā uzlabot savs dzīve veids kāds zāles lietot
+dažreiz slims cilvēki jā apmeklēt sirds ārsts kardioloģija cilvēks vai jā turpināt pieskatīt pie ģimene ārsts
+sirds veselība vērts atbilst [NAME] tabula
+ģimene ārsts aizpildīt tabula un konstatēt vai cilvēks nākamais 10 gads laiks ir redzēt nākotne sirds veselība pasliktināties
+kas ietekmēt sirds veselība
+kāds ir liels risks
+sirds ietekmēt cilvēks vecs smēķēšana asinsspiediens holesterīns pamats
+[NAME] tabula ir vienkāršs un ērts redzēt
+tabula varēt redzēt šodien drīz apstāklis un tas kas mainīt ja cilvēks uzlabot savs dzīve veids piemēram pārtraukt smēķēšana samazināt svars
+vai taisnība vajadzēt apmeklēt ārsts un pārbaude sirds
+cilvēks justies labs kāpēc apmeklēt ārsts
+pārbaude ir bezmaksas
+izmantot iespējams un pārbaude sirds
+latvija sirds un asinsvads slims ir galvenais radīt cilvēki nāve
+eiropa sirds ārsts organizācija latvija ir iekļaut grupa ļoti augsts risks valsts latvija ar sirds slims slims daudz cilvēki
+cilvēks varēt justies labs viss laiks veselība ir kārtība bet gadījums sirds slims
+tas taisnība notikt
+sirds slims varēt sākt gadījums
+ārsts apmeklēt palīdzība skaidrs veselība apstāklis un samazināt slims risks
+kā saņemt pakalpojums
+dažreiz ārsts pats zvanīt un aicināt uz pārbaude cits ārsts cilvēki sūtīt vēstule bet ģimene ārsts cilvēki ir ļoti slogs un bieži nav sazināties ar slims cilvēki
+papildus katrs pats vajadzēt sazināties ar savs ģimene ārsts un teikt jūs gribēt apmeklēt bezmaksas sirds veselība pārbaude
+tas viss viss labs
+
+zāles ražot izplatīt un valsts iestāde zāles valsts iestāde [NAME] sadarbība lai zāles pietikt un dzīve cilvēki varēt tas pirkt
+zāles ražot un izplatīt sūtīt informācija zāles valsts iestāde kāds zāles un cik daudz ir banka un kad notikt zāles piegāde
+zāles valsts iestāde savs tīmekļa_vietne publicēt informācija par zāles
+informācija ir svarīgs gan zāles cilvēki gan ārsts cilvēki
+banka zāles dažreiz nav pieejams
+zāļu piegāde pārraut iemesls ir dažāds piemēram ražot ir kavēt karte priekšmets trūkums zāļu sastāvs daļa deficīts piegāde problēma liels pieprasīt
+[NUM] gads galvenais iemesls bija ražot problēma
+kā banka notikt zāles uzkrājums atjaunot
+zāles ražot informācija zāles valsts iestāde par zāles piegāde pārraut kurš zāles nevarēt piegāde un kad piegāde atjaunot
+iestāde ļoti uzmanība pieskatīt zāles uzkrājums banka
+ja konstatēt problēma tad tūlīt tas sākt risināt piemēram sazināties ar cits ražot cits izplatīt arī cits valsts kurš banka zāles ir
+ko darīt dzīve cilvēki
+dzīve cilvēki kurš zāles lietot regulāri zāles vajadzēt pirkt vismaz mēnesis uz_priekšu
+dzīve cilvēki kurš ir hronisks slims māja jā būt zāles rezerve
+zāles pieejams zāles iestāde ļoti ietekmēt notikt pasaule
+ja sākt armija konflikts vai cits valsts notikt gadījums daba [NAME] tad zāles piegāde uz latvija varēt samazināt
+ja zāles iestāde savs zāles pirkt nevarēt tad tūlīt jā sazināties ar ārsts
+ja cilvēks ir vajadzēt specifisks zāles kurš nevarēt aizstāt tad ārsts ir taisnība izrakstīt zāles kurš nav apstiprināt latvijas zāles reģistrēt
+zāles kas nav reģistrēt zāles iestāde tūlīt pirkt nevarēt vajadzēt speciāls pasūtīt un gaidīt piegāde
+zāles valsts iestāde tīmekļa_vietne ir redzēt latvija zāles reģistrēt
+reģistrēt tas varēt meklēt pēc zāles saukt " vai galvenais sastāvs daļa vai aktīvs priekšmets saukt " piemēram [NAME]
+klikšķis redzēt vairāk informācija lietot instrukcija vai tas ir recepte vai bez recepte zāles un cits informācija
+klikšķis uz galvenais sastāvs daļa saukt " radīt sastāvs ar līdzīgs zāles varēt sasniegt līdzīgs vai lēts zāles ar tāpat ārstēt ietekmēt 
+zaļš simbols nozīme zāles ir banka zāles iestāde varēt zāles pasūtīt un jūs pirkt
+sarkans simbols nozīme zāles banka nav un jā gaidīt tas ražot
+kā skaidrs vai jums vajadzēt zāles ir zāles iestāde
+jā sazināties ar konkrēts zāles iestāde jo sastāvs nevarēt redzēt vai jums tuvs zāles iestāde zāles ir vai nav
+tīmekļa_vietne ir redzēt zāles iestāde lapa
+lapa varēt meklēt savs tuvs zāles iestāde zāles iestāde sazināties informācija un diennakts zāles iestāde
+zāles iestāde lapa regulāri atjaunot papildus lapa informācija ir aktuāls un uzticams
+
+vai jums ir medicīna priekšmets
+es paņemt
+es paņemt tas zāles karte
+kurš zāles karte mans paņemt
+lūdzu tas zāles
+es tavs izrakstīt zāles pret saaukstēšanās
+vai mans ir jā lietot tas zāles
+tavs jā lietot [NAME] zāles
+kāds zāles tu lietot
+kā tas zāles lietot
+kā tas jā lietot
+pa [NUM] piliens 3 reize diena pēc ēst
+2 reize diena pēc ēst
+zāles lietot ārpus
+tas zāles saukt "
+saglabāt informācija
+
+ārstēt iestāde
+kad mans pie jums apmeklēt
+medicīna cilvēks jūs gaidīt [NUM] telpa
+kurš ir pēdējais uz tas telpa
+gaidīt telpa
+es vairāk nedēļa ārstēt slimnīca
+rehabilitācija centrs
+diena centrs darbs cilvēki
+
+uzklausīt medicīna cilvēki
+kur ir ārsts
+ko ārsts tavs stāstīt
+kad apmeklēt galvenais ārsts
+ārsts ārstēt slims cilvēks
+meita vēlēties pieraksts pie ārsts
+vai tu esmu medicīna cilvēks
+kur ir medicīna cilvēki
+šodien sākt strādāt par medicīna cilvēks
+vai ārsts [NAME] ir telpa
+pie ķirurgs
+kur telpa saņemt ķirurgs
+kardioloģija cilvēks ir ārsts kas ārstēt sirds slims
+kardioloģija pārbaude sirds arī asinsvads slims un ārstēt
+zāles cilvēks zināt viss par zāles
+medicīna palīdzība
+mans ir vajadzēt medicīna palīdzība
+vai varēt izsaukt ārsts
+izsaukt lūdzu ārsts
+izsaukt lūdzu ātrā_palīdzība
+pirmais palīdzība
+ātrā_palīdzība
+ātrā_palīdzība
+ātrā_palīdzība
+ātrs atbraukt ātrā_palīdzība
+
+rudens tumšs laiks ir šeit
+ārā lietus vējš slidens lapa_koks un peļķe
+tas apstāklis bieži notikt nelaime negadījums
+bērni slimnīca universitāte slimnīca brīdinājums ik gads rudens palielināt negadījums skaits kas sasniegt nokrist no elektrība skrejritenis vai velosipēds
+īpašs bieži ciešanas bērni un plus augsts cilvēki
+kaut arī likums paredzēt bērni līdz 16 gads braukt ar velosipēds un līdz 17 gads ar elektrība skrejritenis ķivere ir obligāts taisnība dzīve tas lietot tikai dažreiz
+slimnīca informācija parādīt tikai [NUM] % bērni atbraukt ar negadījums galva bija ķivere pārējais ķivere nav lietot
+medicīna cilvēki stāstīt rezultāts bieži ir smags
+lauzt smadzenes satricinājums ilgs ārstēt un rehabilitācija
+dažreiz bērni skola atgriezties tikai pēc vairāk mēnesis
+ķivere nevarēt glābt viss negadījums bet ļoti daudz tas varēt palīdzība samazināt sasist un samazināt negadījums rezultāts
+ik gads slimnīca atbraukt apmēram [NUM] bērni ar tas negadījums
+tas nozīme gandrīz [NUM] bērni diena
+ārsts cilvēki teikt viss bieži nelaime notikt pavisam parasts apstāklis
+bērns braukt uz veikals uz skola vai pie draugs
+uz ceļš tumšs gaisma nav priekša peļķe vai slapjš koks lapa_koks un nokrist notikt sekunde laiks
+1 sekunde notikt nokrist
+papildus speciāls cilvēki atgādināt pirmais jā pārliecināties vai bērns protams braukt ar velosipēds vai skrejritenis vai justies drošs uz ceļš
+skrejritenis nav spēlēt priekšmets tas ir transports
+vecs cilvēki piedāvāt mācīties bērni satiksme noteikums un pārbaude vai viņi tas saprast
+arī pieaugušais jā būt parādīt cilvēks ja vecs cilvēks pats braukt bez ķivere bērns arī ķivere nē lietot
+bērni slimnīca ārsts cilvēki atgādināt ceļš satiksme noteikums ievērot palīdzība saglabāt veselība un dzīve
+ķivere bieži parādīt cik stiprs cilvēks sasist ja nokrist
+braukt ar velosipēds skrejritenis skrituļi slidot vai skrituļi snovbords uzlikt ķivere esmu redzēt un uzmanība
+vienmēr redzēt apkārt pārliecināties drošs varēt braukt
+katrs mēs varēt būt uzmanība un tas veids samazināt negadījums skaits
+drošs sākt ar vienkāršs rīcība uzlikt ķivere ieslēgts_lukturis un esmu uzmanība
+
+vismaz 2 reize nedēļa ir labs vingrot

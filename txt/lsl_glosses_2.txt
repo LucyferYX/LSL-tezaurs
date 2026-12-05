@@ -1,0 +1,446 @@
+mans ir māja
+es esmu māja
+es iet uz māja
+mēs iet uz māja
+kur ir tavs māja
+kur atrasties tavs māja
+mans māja ir rīga
+māja ir liels
+māja ir mazs
+māte atrasties māja
+tēvs atrasties telpa
+māte saukt [NAME]
+tēvs saukt [NAME]
+sveiks māte
+sveiks tēvs
+sveiks māte
+sveiks tēvs
+tas ir mans vīrs [NAME]
+tas ir mans vīrs [NAME]
+vīrs saukt [NAME] bet meita saukt [NAME]
+mans nav vīrs vai vīrs
+es tu mīlēt
+vai tu mīlēt savs radi
+viņš ir mans radi cilvēks
+tas ir mans radi
+tas ir mīlēt
+mīlēt pilns cilvēks
+mans ir tikties
+vīrs svētdiena aicināt uz tikties
+tas ir mans ģimene
+sieviete un vīrietis
+kurš tu patikt viss labs
+viņš ir mīlēt cilvēks
+viņš ir mīlēt
+viņš ģimene ir daudz nauda
+tas ģimene nav daudz bērni
+tas ir tikai parasts ģimene
+nav pilns ģimene tikai 1 vecs cilvēks
+es vīrs un [NUM] bērni
+ģimene ir liels vai mazs
+ģimene esmu tikai es
+ģimene esmu es māte tēvs māsa un brālis
+māja dzīve mans māte un tēvs
+māte un tēvs ir kopā viņi ir abi
+abi tikties
+tēvs ir daudz nauda
+māte ir 1 dēls un 4 meita
+viņi ir tuvs
+vai jums ir brālis vai māsa
+mans ir brālis
+mans nav māsa
+viņš ir 3 brālis
+viņš ir 2 māsa
+māja dzīve vairāk brālis un māsa
+brālis ir daudz draugs
+māsa nav daudz draugs
+mans brālis [NAME] ir spēcīgs
+mans ir jauns mazs dēls
+[NAME] ir jauks mazs meita
+vecs cilvēki vecs radi
+pieaugušais cilvēki
+es dzīve kopā ar savs 12 gads vecs brālis
+tas ir viņš bērns
+bērns saukt [NAME]
+vai jums ir bērni
+mans ir 2 bērni dēls un meita
+[NAME] apmeklēt māja
+vai bērns drīz apmeklēt
+kad mans apmeklēt
+cik gads ir tavs meita
+vai tas ir tavs dēls
+cik jums ir dēls
+cik tavs ir meita
+dēls un meita
+viņi ir dvīnis
+tavs dvīnis redzēt līdzīgs
+dvīnis brālis
+dēls un meita draugs ir jauks
+mēs esmu draugs
+kur ir tavs draugs
+vai tavs ir ģimene
+kāds ir tavs ģimene apstāklis
+mans ģimene ir mazs
+tavs ģimene ir liels
+mans ģimene ir mans māte tēvs tante un vecs tēvs
+mans ir vecs tēvs un vecs māte
+vecs tēvs ir 4 mazs dēls
+vecs māte ir gudrs sieviete
+mīļš vecs māte māja
+vecs tēvs justies vājš
+cik brālēns ir tavs
+mans ir [NUM] māsīca
+viņš brālēns
+teikt tas savs māsīca
+viņi braukt kopā ar māsīca un brālēns
+liepāja dzīve vīrs māte un vīrs tēvs bet ventspils mans radi
+vīrs māte un vīrs tēvs ciemos
+tēvs ir parādīt cilvēks savs dēls
+labs draugs [NAME]
+viņi ir draugs
+viņš draugs
+viņi ir draugs
+es esmu pārāk vājš
+tas bija vājš
+[NAME] draugs ir ļoti gudrs viņš daudz strādāt
+pieskatīt savs bērni
+māsa sveiks
+brālis sveiks
+
+ko darīt tavs vīrs vecs cilvēki
+vīrs tēvs nāve pirms [NUM] gads bet vīrs māte ir pensija cilvēks
+viņš ļoti mīlēt savs mazs bērni
+vai tu šķirties ar vīrs
+es ar vīrs šķirties
+vai vēlēties šķirties laulība
+mēs šķirties
+mēs vairs nē esmu precības esmu šķirties
+dēls drīz būt precības
+atcerēties mūsu precības
+esmu atraitnis
+pēc vīrs nāve es kļuva par atraitnis
+es vēlēties viņš precības
+es esmu precības ar vīrs [NAME]
+mans līgavainis [NAME]
+līgavainis bija liels balts precības kleita
+laulība līgums jā paraksts abi laulība cilvēki
+laulība līgums viņi slēgt pēc precības
+dot laulība līgums
+laulība varēt slēgt baznīca
+es atcerēties viņš mazs zēns
+sieviete ar mazs meitene
+meitene pastaiga kopā ar zēns
+dāvināt skaists tulpe savs tuvs draugs
+
+dažreiz gadījums cilvēki precības gribēt palikt katrs savs uzvārds piemēram [NAME] [NAME] un [NAME] [NAME]
+tas ir iespējams
+bet ir arī gadījums kad dzimt bērns un vecs cilvēki gribēt bērns dot abi uzvārds dubults uzvārds piemēram [NAME] - [NAME]
+vai tas ir iespējams
+nē tas neiespējams likums tas aizliegts
+ja vecs cilvēki ir dažāds uzvārds bērns dot tēvs vai māte uzvārds
+vecs cilvēki jā sarunāt kurš uzvārds bērns dot
+uzmanība gadījums ja vecs cilvēki savs starp nevarēt sarunāt par bērns uzvārds tad jā iet uz bērns tiesa
+bērns tiesa lemt kur vecs cilvēks uzvārds būt bērns
+cits gadījums
+1 no vecs cilvēks ir dubults uzvārds piemēram [NAME] - [NAME]
+tad arī bērns varēt dot tas dubults uzvārds ja otrais vecs cilvēks piekrist
+starp uzvārds jā likt -
+abi vecs cilvēki precības varēt saņemt otrais uzvārds radīt dubults uzvārds piemēram [NAME] - [NAME]
+tad arī bērns uzvārds būt tāpat
+bet ja tēvs ir dubults uzvārds tad precības vīrs un vīrs neiespējams radīt dubults uzvārds no abi uzvārds
+tas ir neiespējams
+uzvārds nedrīkst būt 3 vai vairāk vārds
+varēt dot bērns vārds kāds vecs cilvēki vēlēties
+vecs cilvēki varēt pats izdomāt vārds bērns
+vārds dot likums paredzēt tikai 2 ierobežojums
+bērns varēt būt tikai 2 vārds bez - piemēram [NAME] [NAME]
+nedrīkst būt 3 vai vairāk vārds
+bērns vārds jā atbilst latvija valoda likums
+vārds drīkst būt tikai latvija burti
+nevarēt dot piemēram vārds [NAME] tas mainīt latvija
+arī nē lietot cits valoda paņemt skaņa piemēram [NAME] [NAME] [NAME] [NAME] [NAME] [NAME]
+dot bērni latvija vārds
+
+cik tu esmu garš
+cik tu esmu garš
+esmu gandrīz 200 c m garš
+abi brālis ir 100 70 5 c m garš
+es esmu 100 90 3 c m garš
+mazs meita ir 100 18 c m garš
+[NAME] ir īss bet [NAME] ir garš cilvēks
+
+cik tu svars
+cik jūs kopā svars
+es svars apmēram 80 kilograms
+draugs [NAME] svars 100 19 kilograms
+
+mans ir [NUM] gads
+mans māsa ir 10 gads vecs
+mans brālis ir 7 gads vecs
+mazs dēls ir 14 gads bet mazs meita ir 17
+vecs cilvēki iet pirms 16 minūte
+mans abi vecs cilvēki ir 30 6 gads vecs
+vecs māte ir 60 9 gads
+vecs tēvs ir 70 gads vecs
+vecs cilvēki ir daudz gads
+piedot es uzdot tavs personisks daba jautājums
+cik gads ir tavs meita
+viņš ir 11 gads
+viņš ir gandrīz 13 gads vecs
+cik tavs gads
+kad jūs esmu dzimt
+es esmu dzimt [NUM] gads
+kur tu esmu dzimt
+kāds ir tavs vecs
+[NUM]
+[NUM] gads
+[NUM] gads
+šodien ir [NUM] gads
+kad tu esmu dzimt
+es esmu dzimt [NUM] gads
+viņš dzimt [NUM] gads
+dzimt [NUM] gads
+dzimt [NUM] gads [NUM] janvāris
+es dzimt [NUM] gads [NUM] aprīlis
+nav pilns gads cilvēks
+nav pilns gads cilvēki ieeja aizliegts
+vidējs vecs cilvēks
+māte nav vecs
+vai tu šeit esmu 1
+viņš ir tikai 2
+abi 2
+viņš dzīve nav grūts bet viņš ir
+iet kopā
+žēl es nevarēt
+domāt jā
+es bieži domāt
+domāt par māte un tēvs
+viņš ir nedaudz atpalikt
+
+telefons
+telefons
+vieta telefons
+vieta zvanīt
+[NAME] izmantot telefons
+māja telefons numurs ir [NUM]
+zvanīt mans uz numurs [NUM] paldies
+telefons numurs [NUM]
+zvanīt 1 1 2
+zvanīt uz [NUM]
+tu ir jā zvanīt tas numurs
+viņš telefons
+telefons atlaide
+
+taisnība dzīve taisnība dzīve
+kur tu dzīve
+mēs dzīve
+es dzīve
+es dzīve rīga
+šodien es ar dēls dzīve kopā
+katrs ir savs dzīve apstāklis
+vai tu dzīve tāls no rīga
+vai tas ir tāls no šeit
+vai tas ir tuvs šeit
+es rīt būt rīga
+kurš ir tavs māja numurs
+mans māja numurs ir 20 5
+viņš māja numurs ir [NUM]
+rīga dzīve [NUM] cilvēki
+viņš telpa atrasties rīga
+telpa atrasties vieta
+es dzīve telpa
+latvija ir daudz pilsēta
+rīga ir pilsēta latvija
+viņš dzīve latvija
+viņš ļoti patikt latvija
+viņš nepatikt tas dzīve
+es atrasties šeit rīga latvija
+kur tas ir
+vai viņš telpa ir tuvums
+viņi zināt kur tas ir
+viņi nezināt kur tas ir
+kur notikt
+kad notikt nodot
+[NAME] nodot atslēga līdz vakars
+es meklēt māja atslēga
+telpa atslēga
+atslēga ir pie mans
+kad mans apmeklēt pie jums uz māja
+šodien apmeklēt [NAME] draugs [NAME]
+pie [NAME] ciemos draugs [NAME]
+pie [NAME] [NAME] ciemos draugs [NAME]
+[NAME] ciemos pie [NAME] [NAME]
+radi cilvēki šodien ciemos
+viņi nav sen tikties
+ilgs gads viņi nav tikties
+
+jūra daudz akmens
+jūra rīt būt zems ūdens temperatūra_daba
+slikts peldēt apstāklis
+vasara mēs braukt uz jūra peldēt bet ūdens tāpat bija auksts
+mēs dzīve lauki pie jūra
+lauki bija daudz kluss nekā pilsēta
+viņi braukt uz lauki pie vecs tēvs un vecs māte
+
+veikals [NAME] "
+kur atrasties veikals
+kur ir tuvs veikals
+veikals ir tas
+kase ir tas
+veikals [NAME]
+veikals ir kase
+tuvs ēst veikals atrasties šeit
+ar ēst pilns māja
+pilns veikals
+es braukt uz ēst veikals kase
+viņš atrasties pie kase
+viņš strādāt kase
+
+es šodien braukt uz baznīca
+baznīca ir liels
+rīga nav daudz baznīca
+kur atrasties tuvs baznīca
+vai latvija ir daudz pasts ēkas
+tas ir pasts māja
+braukt kopā uz pasts
+tas ir pasts
+pasūtīt pasts
+kur saņemt paka
+pasūtīt vairāk paka
+aizvest paka uz pasts māja
+mēs ar tēvs iet uz pasts
+
+zāles iestāde [NAME] "
+kur tuvums ir zāles iestāde
+kur atrasties zāles iestāde
+viņi braukt uz zāles iestāde
+zāles iestāde ir mazs cilvēki
+tas darbs cilvēki strādāt zāles iestāde
+pie zāles iestāde ar mums stāvēt dažreiz cilvēki
+mans māte atrasties poliklīnika
+poliklīnika ir mazs
+tas poliklīnika nav liels
+rīt iet uz poliklīnika
+šodien drīz poliklīnika nav daudz darbs cilvēki
+dēls vairs nē strādāt poliklīnika
+kā mans braukt līdz poliklīnika
+kur poliklīnika mans jā atbraukt
+daugavpils atrasties ļoti liels slimnīca es uz tas iet
+mans māte un tēvs strādāt slimnīca
+slimnīca [NAME] "
+cik latvija ir slimnīca
+es šodien nebraukt uz slimnīca
+slimnīca strādāt 10 darbs cilvēki
+
+šeit ir tirgus
+tirgus ir šeit
+tirgus ir ļoti pilns
+mans ģimene vakar bija tirgus
+iet uz tirgus kopā
+gads tirgus
+gads tirgus viss latvija
+tas gads otrais tirgus 
+gads tirgus notikt vēlāk
+[NAME] vakar bija gads tirgus
+ēst no tirgus vai no veikals
+veikals ir vairāk kase
+pirkt priekšmets iegādāties veikals
+es vēlēties iegādāties ēst tas veikals
+ēst veikals
+[NAME] iet uz ēst veikals
+kopā iet uz kase maksāt par pirkt priekšmets
+pirkt priekšmets ir vajadzēt
+labs pirkt priekšmets
+ēst ir augsts cena
+veikals [NAME] nav zems cena
+tas atrasties zems
+cilvēks ēst ēst 
+[NAME] [NAME] un [NAME] kopā iet uz tirgus
+kur vieta rīga atrasties labs un liels tirgus
+viesnīca ir nedaudz darbs cilvēki un daudz cilvēki
+[NAME] ir tas viesnīca darbs cilvēks
+rīga atrasties vairāk ēkas piemēram zāles iestāde banka baznīca pasts poliklīnika skola slimnīca tirgus veikals un viesnīca
+ēkas atrasties vieta
+darbnīca atrasties vieta
+
+es vakar iet uz kafejnīca
+kafejnīca atrasties tas
+kafejnīca ir tukšs
+kur tuvums ir kafejnīca
+[NAME] un [NAME] meklēt kafejnīca
+es maksāt daudz nauda tas kafejnīca
+mēs kafejnīca ēst
+ēst pakalpojums
+pirms vai pēc ēst
+es gribēt ēst
+vai tu gribēt dzert
+es neko negribēt
+otrais ēst
+ko dzert un ko ēst
+vai jūs šodien dzert
+vai tu vēlēties vēl
+vai viņš vēlēties vēl
+domāt viss kārtība
+domāt jā
+domāt nē
+
+gatavoties braukt
+uz kur braukt
+uz kur braukt
+braukt ārpus latvija
+es šodien drīz braukt ar automašīna
+tēvs rīt braukt ar automašīna uz rīga
+automašīna saņemt rīt
+automašīna ir dažāds
+es nevarēt iet līdz automašīna
+automašīna maksāt daudz nauda
+skriet līdz automašīna
+mans ir skaists automašīna
+braukt nakts
+nē braukt vēls nakts
+varbūt skriet varbūt iet bet varbūt braukt
+braukt ar automašīna vai autobuss
+ceturtais autobuss
+ar otrais vai trešais autobuss
+autobuss bija tukšs
+pa ceļš braukt mikro autobuss
+mikro autobuss pakalpojums
+kur ir pieejams taksometrs pakalpojums
+nekas šausmas paņemt taksometrs
+taksometrs parasts ir dzeltens
+vecs cilvēki braukt ar skaists automašīna
+automašīna ir glīts
+viņš justies neglīts
+neglīts cilvēki
+lūdzu darīt mans pakalpojums
+nē pats darīt
+ceļš ir garš
+braukt tas ceļš
+braukt galvenais ceļš
+uz ceļš notikt slikts apstāklis
+uz [NAME] ceļš notikt automašīna avārija
+radīt neglīts apstāklis
+radīt avārija
+viņi piedot par negadījums radīt
+mans ceļš bija avārija
+kur varēt salabot automašīna
+lūdzu salabot mans automašīna
+transports pakalpojums
+es izmantot transports pakalpojums
+automašīna serviss
+es aizvest automašīna uz automašīna serviss
+[NAME] automašīna ir vajadzēt serviss
+kur ir serviss māja
+pilsēta autobuss ir vajadzēt serviss
+lūdzu aizvest es uz rīga
+lūdzu atvest es no rīga
+vai arī tu vajadzēt atvest
+viņi bija aizvest liepāja
+automašīna atvest
+veikals atvest ēst priekšmets
+bez gals
+gals pirkt priekšmets
+priekšmets lielums
+gaidīt pie luksofors gaisma
+laimīgs ceļš
+ēst piegāde

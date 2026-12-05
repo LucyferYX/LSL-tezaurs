@@ -1,0 +1,448 @@
+kad
+drīz
+tūlīt
+vēlāk
+nesen
+sen
+tuvs
+tāls
+pēc nedēļa
+pirms nedēļa
+pēc 2 mēnesis
+pirms mēnesis
+tikai 1 nedēļa
+pēc apmēram 90 diena
+pirms [NUM] gads
+pēc [NUM] gads
+pēc dažreiz gads
+pēc 20 gads
+neilgs pēc tas
+jā notikt arī nākotne
+šodien laiks šodien drīz
+
+vasara sezona
+tieši ziema sezona
+rudens vai pavasaris sezona
+gads garš diena ir vasara
+gads īss diena ir ziema
+pavasaris augs lapa_koks
+rudens koks lapa_koks ir krāsa
+koks ir vairāk lapa_koks
+vasara tuvums
+pavasaris vasara rudens un ziema ir gads laiks
+kurš ir tavs mīļš gads laiks
+vasara parasts ir silts
+rudens apmeklēt ar vējš
+apmeklēt rudens gleznot latvija
+ziema sniegs
+debesis rudens bieži ir pelēks
+ziema šodien gads bija auksts
+pavasaris un rudens lietus
+pavasaris ir 1 no 4 gadalaiks
+4 gads laiks
+gadalaiks laiks apstāklis mainīt ik gads
+
+kalendārs
+kalendārs diena
+kalendārs svētki
+4 kalendārs nedēļa
+kur varēt pirkt kalendārs
+kāds šodien ir datums
+šodien ir [NUM] datums
+šodien ir [NUM] janvāris
+piektais janvāris mans ir darbs
+20 ceturtais janvāris mans ir dzimšanas_diena
+janvāris auksts laiks
+šodien ir [NUM] februāris
+februāris ir gads īss mēnesis
+februāris ir 20 8 diena
+sākums no trešais februāris
+šodien ir [NUM] marts
+marts māsa ir liels jubileja
+marts ir gads trešais mēnesis
+pirmais marts ir uzskatāms par pavasaris sākums
+gaidīt marts
+šodien ir [NUM] aprīlis
+aprīlis ir 30 diena
+pirmais aprīlis ir joks diena
+kur aprīlis datums tas notikt
+gaidīt 20 septītais aprīlis
+šodien ir [NUM] maijs
+pirmais maijs ir darbs svētki
+maijs ir silts pavasaris mēnesis
+maijs zieds dažāds krāsa puķe
+maijs otrais svētdiena ir māte diena_kalendārs
+šodien ir [NUM] jūnijs
+20 trešais un 20 ceturtais jūnijs ir latvija svētki diena_kalendārs
+jūnijs parasts ir silts vakars
+tikties jūnijs beigas
+20 sestais jūnijs
+šodien ir [NUM] jūlijs
+jūlijs nakts ir īss
+jūlijs redzēt nākotne
+karsts laiks ir gaidīt jūlijs vidus
+astotais jūlijs gaiss temperatūra_daba sasniegt 30 2 grādi
+šodien ir [NUM] augusts
+sākums no trešais augusts
+augusts ir gads astotais mēnesis
+30 pirmais augusts ir uzskatāms par vasara beigas
+sestais augusts ventspils ūdens temperatūra_daba sasniegt + 19 grādi
+šodien ir [NUM] septembris
+septembris ceturtais svētdiena ir nedzirdīgs diena_kalendārs
+piektais septembris bija pirmais skola rīts
+20 trešais septembris ir starp pasaule zīmju_valoda diena_kalendārs
+30 septembris ir starp pasaule tulks diena_kalendārs
+šodien ir [NUM] oktobris
+oktobris laiks apstāklis ir mainīgs
+oktobris pirmais pirmdiena ir starp pasaule ārsts diena_kalendārs
+oktobris beigas diena ir tumšs
+koks lapa_koks varēt sākt nokrist oktobris
+šodien ir [NUM] novembris
+novembris bieži redzēt pelēks debesis
+novembris ir rudens pēdējais mēnesis
+kopā gaidīt novembris sākums
+17 novembris starp pasaule universitāte cilvēki diena_kalendārs
+šodien ir [NUM] decembris
+decembris ir pirmais ziema mēnesis
+devītais decembris gaiss temperatūra_daba nakts bija - 11 grādi
+decembris bieži sniegs
+decembris sākums
+
+0 grādi
+no 0 līdz - 4 grādi
+[NUM] grādi
+- [NUM] grādi
+labs temperatūra_daba ūdens gandrīz + [NUM] grāds
+rīt vakars gaiss temperatūra_daba samazināt līdz apmēram - [NUM] grādi
+gaiss temperatūra_daba sasniegt [NUM] grādi
+daugavpils nakts gaidīt augsts gaiss temperatūra_daba
+gaiss temperatūra_daba svārstīties no - 3 līdz - 7 grādi
+ūdens temperatūra_daba būt zems tikai 0 grādi
+ūdens ir auksts temperatūra_daba ir apmēram + 4 grādi
+
+latvija tradīcija un svētki
+latvija 18 novembris svētki latvija republika proklamācija diena_kalendārs
+šodien ir svētki
+viss pasaule šodien ir svētki
+kur datums tu ir dzimšanas_diena
+daudz laimīgs dzimšanas_diena
+mēs rīt svētki [NAME] dzimšanas_diena
+nedēļa beigas mans brālis ir jubileja
+ziema svētki
+šodien pasaule svētki ziema svētki
+ziema svētki egle
+egle asociācija ar nāve krievija tradīcija
+30 pirmais oktobris vakars svētki halovīns
+halovīns asociācija ar oranžs violets un melns krāsa
+halovīns laiks ir gads šausmas nakts
+vai jums ir konfekte halovīns
+konfekte vai izjokot "
+halovīns dažreiz izjokot cilvēki
+
+jau šodien svētdiena svinēt atzīmēt māte diena_kalendārs
+tu mīļš mīļš māte es mīlēt tu kā neviens tu esmu mans dārgs par saule un balts diena
+tas latvija dzeja cilvēks [NAME] rakstīt par māte
+silts saule zils debesis un puķe jau sveiks mēs pavasaris
+pavasaris mums ir prieks dāvināt zieds un skaists vārds mums tuvs cilvēki
+tuvs diena kad teikt paldies un mīļš vārds savs māte
+nav tikai māte bet arī vecs māte kristības māte vīrs māte vīrs māte un tante
+šodien gads māte diena_kalendārs svinēt [NUM] datums
+ir arī valsts kur māte diena_kalendārs svinēt cits laiks
+piemēram spānija un lietuva māte diena_kalendārs šodien gads astotais decembris kad kristības māja godināt jēzus_kristus māte
+francija māte diena_kalendārs svinēt maijs pēdējais svētdiena
+interesants latvija ģimene lokā māte diena_kalendārs sākt svinēt jau sen [NUM] gads bet pamats atzīmēt tikai no [NUM] gads
+viss bieži māte diena_kalendārs dāvināt zieds un nedaudz sirsnīgs dāvana bet galvenais ir atcerēties savs māte un teikt paldies par mīlēt un rūpēties
+kāds zieds dāvināt
+bieži dāvināt zieds kāds ir māte mīļš
+gads mainīt populārs dāvināt zieds mainīt
+piemēram no [NUM] līdz [NUM] gads ļoti populārs dāvināt bija [NAME] bet no [NUM] līdz [NUM] gads [NAME] bet no [NUM] līdz [NUM] gads [NAME]
+vēlāk dāvināt [NAME] [NAME] un [NAME]
+mūsu mīļš tulpe kļuva populārs no 2000 gads
+vēl 1 skaists māte diena_kalendārs tradīcija ir tēvs kopā ar bērni izgatavot skaists karte un cept kūka vai izgatavot rīts ēst pasniegt māte
+māte diena_kalendārs varēt braukt kopējs ģimene pastaiga vai atpūta
+15 maijs atzīmēt starp pasaule ģimene diena_kalendārs
+rīga un cits vieta latvija notikt māte diena_kalendārs un starp pasaule ģimene diena_kalendārs dāvināt koncerts un svētki pasākums
+informācija par pasākums meklēt valdība tīmekļa_vietne
+galvenais atcerēties sveiks savs māte
+
+pirmdiena ir darbs
+tas pirmdiena mans ir brīvs diena_kalendārs
+nevarēt gaidīt brīvs diena_kalendārs
+brīvs diena_kalendārs parasts ir sestdiena un svētdiena
+žēl nevarēt es otrdiena ir darbs diena_kalendārs
+es gaidīt pirmdiena rīts
+tas pirmdiena būt nedaudz saule
+uz pirmdiena
+vai tas notikt nākamais pirmdiena
+otrdiena rīts būt lietus
+tas otrdiena es bija darbs
+otrdiena pēcpusdiena
+otrdiena draugs
+otrdiena ir darbs diena_kalendārs
+nākamais otrdiena
+es šodien drīz gatavoties otrdiena
+tikai trešdiena
+nākamais trešdiena
+trešdiena gaidīt silts laiks
+brālis gatavoties trešdiena ceļojums
+dažāds atlaide ir katrs trešdiena
+es gatavoties darbs dokuments trešdiena
+nākamais ceturtdiena
+šodien ir ceturtdiena
+katrs ceturtdiena
+dokuments varēt saņemt ceturtdiena
+ceturtdiena vakars gaidīt lietus
+ceturtdiena es parasts strādāt no māja
+piektdiena lietus
+no pirmdiena uz piektdiena
+piektdiena rīts būt saule
+piektdiena zābaks ir atlaide
+dokuments saņemt piektdiena
+tas bieži notikt piektdiena
+piektdiena
+vai [NAME] notikt sestdiena
+sestdiena ir mans draugs [NAME] mīļš nedēļa diena
+atlaide sestdiena ir viss labs
+mēs izvēlēties tieši sestdiena
+braukt sestdiena
+sestdiena
+no sestdiena uz svētdiena
+gaidīt tu svētdiena
+dokuments jā nodot līdz svētdiena
+svētdiena mans patikt viss labs
+vai veikals svētdiena strādāt
+nākamais svētdiena būt saulains
+prieks svētdiena
+
+diena laiks
+laiks redzēt nākotne par šodien
+sinoptiķis zināt rīt diena laiks redzēt nākotne
+es zināt rīt vakars laiks redzēt nākotne
+viņš redzēt vakar laiks redzēt nākotne
+šodien ir saulains silts laiks
+rīt ir gaidīt spēcīgs lietus
+vakar bija nedaudz lietus
+pēc drīz lietus
+debesis mākonis
+debesis bija pilns ar mākonis
+rīt būt mākonis
+mākonis debesis
+septītais debesis
+debesis atrasties balts mākonis
+tumšs vai pelēks mākonis solīt lietus
+mākonis lēns kustība debesis
+pelēks mākonis varbūt būt lietus
+1 liels mākonis
+mainīgs mākonis daudzums
+liels daudzums
+lietus jā lietot lietussargs un lietus mētelis
+gatavoties mums viss lietus mētelis
+viss ģimene lietus lietot lietussargs
+kur ir [NAME] lietussargs
+tu esmu bez lietussargs
+debesis šodien rīts bija gaišs
+šodien rīts bija gaišs rīts
+šodien rīts bija spēcīgs lietus
+lietus laiks
+gaidīt lietus laiks apstāklis
+vājš lietus sākt rīts
+lietus bija vājš
+tūlīt būt stiprs lietus
+lietus viss diena
+bez vējš
+pūst stiprs vējš
+vilkt mētelis jo pūst vējš
+kad sākt pūst vējš
+mainīgs ātrums vējš
+vējš ātrums
+pēc lietus saule
+spīdīgs saule
+saule spīdīgs rīt
+tikai nesen spīdīgs saule
+pilns mēness
+mēness spīdīgs nakts
+mēness atstarot saule gaisma
+atstarot gaisma
+mans mētelis atstarot gaisma
+es debesis redzēt mēness
+saule ir diena bet mēness nakts
+mēness nav spīdīgs
+ļoti spīdīgs saule
+saule nav redzēt
+debesis ir daudz zvaigznes
+zvaigznes nakts bija spīdīgs
+auksts ziema nakts spīdīgs zvaigznes
+vēss rudens rīts lietus
+starp zvaigznes
+sniegs uz ceļš
+nē ēst dzeltens sniegs
+biezs balts sniegs
+tikai šodien sniegs un gaidīt nedaudz krusa
+skaists sniegpārslas
+sniegpārslas ir auksts
+es tāls dzirdēt pērkons
+spīdīgs zibens vētra laiks
+negaiss laiks bija redzēt zibens
+starp mākonis [NAME] redzēt zibens
+pēc zibens es dzirdēt pērkons
+pērkons bija ļoti skaļš vētra un negaiss traucēt gulēt
+pērkons un zibens solīt vētra
+liels stiprs vētra
+stiprs negaiss
+gaidīt vētra apstāklis
+vētra skaļš nakts negaiss
+mans ir vēss es vilkt mētelis
+vēss rīts
+
+rīts ziņas 900 sekunde "
+avīze vakars ziņas "
+sinoptiķis īpašs brīdinājums par spēcīgs vētra un krusa
+sinoptiķis solīt silts saulains laiks
+šodien rīts sinoptiķis solīt spēcīgs vējš
+sinoptiķis solīt biezs sniegs
+vai tu esmu sinoptiķis
+sinoptiķis vējš ātrums sasniegt [NUM] metrs sekunde
+
+latvija stiprs vētra
+[NUM] augusts latvija bija negaiss
+stiprs vējš lietus un [NAME] krusa bojājums cilvēki īpašums
+māja noņemt jumts
+daudz lauzt koks un bojājums lauki
+[NAME] tuvs konstatēt vējš ātrums [NUM] metrs sekunde [NAME] [NUM] metrs sekunde
+rīga negaiss laiks noplūde iela
+negaiss dēļ apmēram [NUM] māja saimniecība viss latvija bija bez elektrība
+drīz varēt saņemt atbalsts vētra laiks bojājums māja jumts salabot un logs atjaunot vai mainīt
+daba avārija arī cits eiropa valsts
+vētra bija arī zviedrija un norvēģija stiprs lietus pērkons negaiss
+rezultāts noplūde cilvēki evakuācija slēgt ceļš satiksme traucēt
+slovēnija noplūde nāve vismaz
+noplūde izplatīt ļoti liels teritorija
+spānija šodien vasara ceturtais stiprs karsts posms
+gaiss temperatūra_daba līdz 40 4 grādi
+karsts laiks dēļ palielināt uguns risks
+portugāle stiprs vairāk brīvs daba uguns
+gruzija kalns bija zeme nogruvums
+vismaz [NUM] cilvēki nāve vairāk_nekā [NUM] cilvēki zudums notikt meklēt darbs
+
+līdz rīts
+rīts
+šodien nav vakars
+ir vēls rīts
+šodien ir ļoti vēls
+agrs rīts
+agrs no rīts
+viņš aizvest agrs nakts
+par agrs
+vēls vakars
+skaists rīts
+rīt rīts
+piecos rīts
+deviņos rīts
+rīts un vakars
+vienos diena
+trijos pēcpusdiena
+apmēram četros pēcpusdiena
+pēcpusdiena
+es gaidīt pēcpusdiena
+astoņos vakars
+drīz būt vakars
+1000 un 1 nakts
+vienos nakts
+trijos nakts
+ļoti vēls divos nakts
+drīz būt nakts
+kluss tumšs nakts
+kluss zvaigznes nakts
+šodien ir ļoti vēls
+tikai 1 sekunde
+pēc apmēram 5 sekunde
+gads ir 12 mēnesis
+12 stunda
+1 diena ir vairāk stunda
+diennakts ir diena un nakts
+pilns diennakts
+1 stunda ir 60 minūte
+1 minūte ir 60 sekunde
+70 kilometrs stunda
+80 kilometrs stunda
+70 dažāds pakalpojums
+80 dažāds pasūtīt
+5 diena nedēļa no pulkstenis 8 līdz 17
+vēl 17 metrs
+1 metrs
+5 metrs sekunde
+apmēram 4 metrs sekunde
+6 stunda 7 minūte un 8 sekunde
+šodien ir jauks diena
+kāds ir laiks apstāklis
+slikts laiks apstāklis
+šodien laiks apstāklis
+laiks apstāklis mainīt ātrs
+pulkstenis laiks ir 12
+diena ir īss
+nakts ir garš
+šodien rīt vai vakar
+vakar nav labs
+viņš vakar atbraukt uz rīga
+līdz rīga vēl apmēram 18 minūte
+līdz rīga vēl braukt apmēram 13 kilometrs
+
+1 minūte
+cik minūtes
+cik ir pulkstenis
+teikt lūdzu cik ir pareizs pulkstenis
+pus 1
+pus 2
+apmēram pus 3
+gandrīz pus 4
+drīz būt pus 5
+šodien ir pus 6
+apmēram pus 7
+pus 8
+tikties pus astoņos
+vēl nav pus 9
+vēlāk varbūt pus deviņos vai pus 10
+šodien drīz ir pus 10
+pus 11
+pulkstenis ir pus 12
+nav pus 11 ir pus 12
+
+cik pulkstenis
+bet cik pulkstenis tas sākt
+tas notikt četros diena
+tikties sešos vai septiņos
+labāk tikties 10 vakars
+nē labāk 11
+tikties rīt 12
+
+vai tu varēt teikt mans cik pulkstenis
+pulkstenis ir 5
+pulkstenis sešos
+pulkstenis septiņos vai astoņos
+pulkstenis atpalikt par 10 minūtes
+pulkstenis deviņos
+pulkstenis piecos
+pulkstenis piecos rīts
+pulkstenis divos nakts
+tas ir jauns lēts pulkstenis
+pirms 9 minūtes
+autobuss atbraukt pēc 15 minūtes
+tikai 15 sekunde
+mans pulkstenis šodien atpalikt
+
+varbūt apmēram 14 vai 16 minūte
+apmēram 6 stunda un 13 minūte
+apmēram 3 stunda
+apmēram 20 minūte
+5 minūte pāri 12
+15 minūte pāri 11
+20 minūte pāri 10
+30 minūte pāri 5
+40 minūte pāri 7
+40 5 minūte pāri 9
+50 6 minūte pāri 8
+
+[NUM] gads 100
+19 gads 100 otrais pus
+jau 20 pirmais gads 100
+latvija apstāklis [NUM] gads 100 [NUM] - [NUM] gads.

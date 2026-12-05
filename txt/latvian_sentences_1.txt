@@ -1,0 +1,362 @@
+Sveiki!
+Sveicināti!
+Sveiciens!
+Sveiks!
+Sveika!
+Sveiks, [NAME].
+Sveika, [NAME]!
+Labdien!
+Labdien, [NAME].
+Labvakar!
+Labvakar, [NAME].
+Labrīt!
+Labrīt, [NAME].
+Labrīt, mani draugi!
+Čau!
+Čau, [NAME]!
+Mans vārds ir [NAME].
+Man ir divi vārdi - [NAME] un [NAME].
+Mans uzvārds ir [NAME].
+Cilvēkiem ir dažādi vārdi un uzvārdi.
+Mani sauc [NAME].
+Mani sauc [NAME] [NAME] [NAME]!
+Pilnais vārds ir [NAME] [NAME] [NAME].
+Kā man tevi saukt?
+Kādā vārdā man tevi saukt?
+Kādā vārdā tevi saukt?
+Vai tevi saukt par [NAME]?
+Kā tevi sauc?
+Kā jūs visus sauc?
+Kāds ir jūsu vārds?
+Viņu sauc [NAME] [NAME].
+Viņa vārds ir [NAME].
+Viņas vārds ir [NAME].
+Vai tavs vārds ir [NAME]?
+Šī cilvēka vārds ir [NAME].
+[NAME] ir šīs personas vārds.
+Personas personvārds.
+Persona [NAME].
+Personas uzvārds.
+Kāds ir tavs vārds?
+Kāds ir viņas uzvārds?
+
+Atļaujiet stādīties priekšā.
+Prieks tevi redzēt.
+Priecājos jūs redzēt.
+Priecājos Jūs redzēt.
+Es negribu tevi redzēt...
+Man bija prieks tevi redzēt.
+Ļoti patīkami!
+Man ir patīkami tevi redzēt.
+Man ir ļoti patīkami jūs redzēt.
+Iepazīsimies!
+Prieks iepazīties!
+Priecājos ar Jums iepazīties!
+Man bija prieks ar jums iepazīties.
+Novēlu jums veiksmi!
+Novēlam Jums veiksmi!
+Novēlē viņam labu veiksmi.
+Atvainojiet, mēs steidzamies.
+Man arī jāiet.
+
+Nāc!
+Tad nāciet!
+Labi, nāc mums līdzi.
+Es aicinu jūs līdzi.
+Nāciet līdzi.
+Lūdzu, nāciet līdzi man!
+Sveika, kā šodien klājas?
+Kā tev iet?
+Kā tev klājas?
+Labrīt, kā iet tev?
+Bet kā klājas tev?
+Kā Jums klājas?
+Kā klājas [NAME]?
+Bet kā klājas tavam draugam [NAME]?
+Man iet labi.
+Man ir jāiet uz turieni.
+Tev ir jāiet tur.
+Kur mums ir jāiet?
+Kur mēs ejam?
+Es jau eju!
+Kā jūties?
+Kā tu jūties?
+Ir labi.
+Ir slikti.
+Man iet labi.
+Man iet slikti.
+Es jūtos labi.
+Es jūtos slikti.
+Viss ir ok.
+Tas nekas, ir ok.
+Labais!
+Mums viss ir labi.
+Un Jums?
+Un kā jums?
+Un kā ir tev?
+Paldies, normāli.
+Iet normāli.
+Viss ir kārtībā.
+Viss nav kārtībā.
+Uztur kārtībā.
+Viss būs labi.
+Viss bija labi.
+Vai tev viss ir labi?
+Paldies!
+Paldies tev.
+Paldies, kā ir tev?
+Paldies par palīdzību!
+Paldies par palīdzēšanu!
+Lūdzu!
+Lūdzu, [NAME]!
+Lūdzu, nāciet!
+Lūdzu, esat priecīgi.
+Atvainojiet!
+Lūdzu, atvainojiet!
+Lūdzu, piedodiet.
+Piedodiet man.
+Piedod man.
+Piedod man, [NAME].
+Es atvainojos.
+Tu atvainojies?
+Vai tu atvainosies?
+Viņa atvainojās.
+Palīdziet man!
+Palīdzi man!
+Palīdzi [NAME].
+Vai tu vari palīdzēt?
+Tu nevari palīdzēt?
+Kā es varu palīdzēt?
+Es palīdzēšu!
+Es nevaru palīdzēt.
+Vai palīdzēt ir labi?
+Vai palīdzēsi?
+Vai tev palīdzēt?
+Man tev bija jāpalīdz.
+Es gribu palīdzēt.
+Viņa negrib viņam palīdzēt.
+Es gribu viņai palīdzēt.
+Mums ir neliela problēma.
+Nav problēmu.
+Sāksim!
+Sadarbojamies kopā!
+
+Es saprotu.
+Vai tu saproti?
+Es saprotu tevi.
+Es nevaru tevi saprast.
+Atvainojos, nesaprotu.
+Viņš neko nesaprot.
+Man atkārtot?
+Atkārto vēl [NUM] reizi...
+Lūdzu, atkārto vēl vienu reizi.
+Lūdzu, atgādiniet.
+Atgādinājums jums visiem.
+Ko tu vēlies vēl?
+Protams!
+Jā, protams!
+Protams, ka nē!
+Noteikti tā nav.
+Piekrītu!
+Jā, es piekrītu.
+Labi, viņa piekrīt.
+Nepiekrītu!
+Nē, nepiekrītu!
+Viņi nepiekrita.
+Es domāju, ka tas tā nav.
+Tas ir precīzi pareizi!
+Tas ir nepareizi!
+Pilnīgi pareizi!
+Kāda ir tava atbilde?
+Pilnīgi nepareiza atbilde!
+Atbildes nav pareizas.
+Viņš nebija pareizs šajā situācijā.
+Patiesības brīdis.
+Šis brīdis ir patiesībai.
+Jums taisnība.
+Nē, tā nav taisnība.
+Jā, tā ir patiesība.
+Visiem jums ir taisnība.
+Diemžēl Jums nav taisnība.
+Patiess cilvēks.
+Šīs personas ir uzticamas.
+
+Būsim pieklājīgi!
+Ilgus dzīves gadus!
+Laimi!
+Uz veselību!
+Veselību!
+Novēlu Jums labu veselību!
+Panākumus darbā!
+Novēlu sasniegumus dzīvē!
+Sasniegt mērķi!
+Es to ļoti novērtēju.
+Novērtē to.
+
+Man ir prieks.
+Man, diemžēl, nav prieka.
+Vai viņa ir priecīga?
+Vai viņš ir priecīgs?
+Es esmu labs.
+Es esmu slikts.
+Es esmu laimīgs.
+Es esmu laimīga.
+Man patīk [NAME].
+Man nepatīk [NAME].
+Man viņš nepatīk.
+Man viņa nepatīk.
+Es viņai patīku.
+Es viņam patīku.
+Es viņai nepatīku.
+Es viņam nepatīku.
+Kāds tu esi?
+Vai [NAME] ir labs?
+Vai [NAME] ir laba?
+Vai [NAME] ir slikts?
+Vai [NAME] ir slikta?
+[NAME] ir ļoti laba.
+[NAME] ir ļoti slikta.
+Es esmu priecīgs.
+Es esmu bēdīgs.
+Es neesmu priecīgs.
+Es neesmu ļoti priecīga.
+Es neesmu bēdīgs.
+Es neesmu ļoti bēdīga.
+Viņš nav laimīgs.
+Viņa nav laimīga.
+Vai tu esi bēdīgs?
+Vai jūs esat priecīgs?
+Kāpēc?
+Kāpēc tu esi bēdīgs?
+Kāpēc jūs esat bēdīgi?
+[NAME] ir priecīga.
+[NAME] ir bēdīga.
+Viņš ir laimīgs.
+Viņa ir laimīga.
+Viņš nav ļoti laimīgs cilvēks.
+Man ir jābūt laimīgai.
+Man ir jābūt priecīgam.
+Es gribu būt laimīgs.
+Es gribu būt ļoti priecīgs.
+Mēs esam laimīgi.
+Mēs esam bēdīgi.
+Mēs esam priecīgi.
+Viņas ir priecīgas un laimīgas.
+Viņi ir laimīgi un priecīgi.
+Viņa nav bēdīga.
+
+Pienāc pie manis.
+Vai jūs esat satraukti?
+Vai Jūs esat satraukts?
+Neuztraucieties!
+Neuztraucies, viss ir labi.
+Galvenais ir nesatraukties.
+Tikai neuztraucaties.
+Uzgaidiet!
+Pagaidiet mani!
+Ko tu dari?
+Ko mēs daram?
+Ko viņš darīs?
+Jā!
+Jā, labi!
+Es pateicos tev!
+Paldies, jā!
+Pateicos, jā!
+Piedod, jā!
+Jā, es gribu.
+Jā, es zinu.
+Vai tu esi [NAME]?
+Jā, es esmu [NAME].
+Nē!
+Nē, slikti!
+Paldies, nē!
+Piedod, nē!
+Pateicos, nē!
+Atvainojiet, piemēram, kā?
+Es atvainojos.
+Nē, es negribu.
+Nē, es nezinu.
+Nē, es nezinu [NAME].
+Nē, es neesmu [NAME].
+Man nav.
+Man ir.
+Kas tas ir?
+Kas tas varētu būt?
+Vai tas ir?
+Vai tu zini?
+Vai jūs zināt?
+Vai jūs daudz zināt?
+Es zinu.
+Es nezinu.
+Es zinu maz.
+Es daudz nezinu.
+Es nezinu, kas tas ir.
+Vai tu vari runāt?
+Vai jūs nevarat runāt?
+Viņa runā.
+Viņa runāja.
+Lūdzu, runājiet.
+Lūdzu, runā ātrāk.
+Lūdzu, runājiet lēnāk.
+Jūs runājat ātri.
+Jūs runājiet lēni.
+Viņš ļoti ātri runā.
+Viņa maz runā.
+Viņa daudz runā.
+Viņš maz runā.
+Viņš sacīja.
+Ko tu saki?
+Ko [NAME] saka?
+Sakiet, lūdzu.
+Ko viņš teica?
+Ko man teikt?
+Ko mums teikt?
+Mēs tev jau teicām.
+Gan viņa teica, gan es teicu.
+Viņa daudz teica.
+Piemēram?
+Piemēram kā?
+Uzmanību!
+Īpaša uzmanība.
+Tikai uzmanies.
+Lūdzu, uzmanaties!
+Šausmas!
+Šausmīgi!
+Nekas šausmīgs.
+Nekas briesmīgs.
+Nekas briesmīgs nav noticis.
+Diemžēl, es nevaru...
+Diemžēl.
+Žēl!
+Man ir jūs žēl.
+Es tevi žēloju.
+Negribu žēlot.
+Es tevi pažēlošu.
+Apžēlo mani!
+Tas nekas!
+Nekas!
+Tad jau nekas.
+Nekas slikts.
+Neko nevar darīt...
+Tu pats.
+Paši cilvēki.
+Visu labu!
+Paldies, visu labu!
+Dusi saldi, arlabunakti.
+Saldu miegu, arlabunakti!
+Paldies, arlabunakti!
+Arlabunakti!
+Arlabunakti, [NAME]!
+Paldies un uz redzēšanos!
+Uz redzēšanos!
+Uz redzēšanos, [NAME]!
+Laimīgi!
+Laimīgi, [NAME]!
+Prieks tevi satikt.
+Labi, tad satiksimies vēlāk.
+Divu cilvēku satikšanās.
+Uz tikšanos, atā!
+Atā, tiksimies vēlāk.
+Ok, atā!
+Atā, [NAME]!
+Paldies un atā!

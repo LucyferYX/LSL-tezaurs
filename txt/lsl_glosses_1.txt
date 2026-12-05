@@ -1,0 +1,362 @@
+sveiks
+sveiks
+sveiks
+sveiks
+sveiks
+sveiks [NAME]
+sveiks [NAME]
+labs diena
+labs diena [NAME]
+labs vakars
+labs vakars [NAME]
+labs rīts
+labs rīts [NAME]
+labs rīts mans draugs
+sveiks
+sveiks [NAME]
+mans vārds ir [NAME]
+mans ir 2 vārds [NAME] un [NAME]
+mans uzvārds ir [NAME]
+cilvēki ir dažāds vārds un uzvārds
+mans saukt [NAME]
+mans saukt [NAME] [NAME] [NAME]
+pilns vārds ir [NAME] [NAME] [NAME]
+kā mans tu saukt
+kāds vārds mans tu saukt
+kāds vārds tu saukt
+vai tu saukt par [NAME]
+kā tu saukt
+kā jūs viss saukt
+kāds ir tavs vārds
+viņš saukt [NAME] [NAME]
+viņš vārds ir [NAME]
+viņš vārds ir [NAME]
+vai tavs vārds ir [NAME]
+tas cilvēks vārds ir [NAME]
+[NAME] ir tas cilvēks vārds
+cilvēks vārds
+cilvēks [NAME]
+cilvēks uzvārds
+kāds ir tavs vārds
+kāds ir viņš uzvārds
+
+atļauja stāvēt priekša
+prieks tu redzēt
+prieks jūs redzēt
+prieks tu redzēt
+es negribēt tu redzēt
+mans bija prieks tu redzēt
+ļoti patikt
+mans ir patikt tu redzēt
+mans ir ļoti patikt jūs redzēt
+iepazīties
+prieks iepazīties
+prieks ar tavs iepazīties
+mans bija prieks ar jums iepazīties
+novēlēt jums veiksme
+novēlēt tavs veiksme
+novēlēt viņš labs veiksme
+piedot mēs steigties
+mans arī jā iet
+
+nāc
+tad nāc
+labs nāc mums līdzi
+es aicināt jūs līdzi
+nāc līdzi
+lūdzu nāc līdzi mans
+sveiks kā šodien iet
+kā tu iet
+kā tu iet
+labs rīts kā iet tu
+bet kā iet tu
+kā tu iet
+kā iet [NAME]
+bet kā iet tavs draugs [NAME]
+mans iet labs
+mans ir jā iet uz tas
+tu ir jā iet tas
+kur mums ir jā iet
+kur mēs iet
+es jau iet
+kā justies
+kā tu justies
+ir labs
+ir slikts
+mans iet labs
+mans iet slikts
+es justies labs
+es justies slikts
+viss ir labs
+tas nekas ir labs
+labs
+mums viss ir labs
+un tavs
+un kā jums
+un kā ir tu
+paldies normāls
+iet normāls
+viss ir kārtība
+viss nav kārtība
+uzturēt kārtība
+viss būt labs
+viss bija labs
+vai tu viss ir labs
+paldies
+paldies tu
+paldies kā ir tu
+paldies par palīdzība
+paldies par palīdzība
+lūdzu
+lūdzu [NAME]
+lūdzu nāc
+lūdzu esmu prieks
+piedot
+lūdzu piedot
+lūdzu piedot
+piedot mans
+piedot mans
+piedot mans [NAME]
+es piedot
+tu piedot
+vai tu piedot
+viņš piedot
+palīdzība mans
+palīdzība mans
+palīdzība [NAME]
+vai tu varēt palīdzība
+tu varēt palīdzība
+kā es varēt palīdzība
+es palīdzība
+es nevarēt palīdzība
+vai palīdzība ir labs
+vai palīdzība
+vai tu palīdzība
+mans tu bija jā palīdzība
+es gribēt palīdzība
+viņš negribēt viņš palīdzība
+es gribēt viņš palīdzība
+mums ir nedaudz problēma
+nav problēma
+sākt
+sadarbība kopā
+
+es saprast
+vai tu saprast
+es saprast tu
+es nevarēt tu saprast
+piedot nesaprast
+viņš neko nesaprast
+mans atkārtot
+atkārtot vēl [NUM] reize
+lūdzu atkārtot vēl 1 reize
+lūdzu atgādināt
+atgādināt jums viss
+ko tu vēlēties vēl
+protams
+jā protams
+protams nē
+precīzs tas nav
+piekrist
+jā es piekrist
+labs viņš piekrist
+nē piekrist
+nē piekrist
+viņi nē piekrist
+es domāt tas tas nav
+tas ir precīzs pareizs
+tas ir nepareizs
+pilns pareizs
+kāds ir tavs atbilde
+pilns nepareizs atbilde
+atbilde nav pareizs
+viņš nav pareizs tas apstāklis
+taisnība drīz
+šodien drīz ir taisnība
+tavs taisnība
+nē tas nav taisnība
+jā tas ir taisnība
+viss jums ir taisnība
+žēl tavs nav taisnība
+taisnība cilvēks
+tas cilvēki ir uzticams
+
+būt pieklājība
+ilgs dzīve gads
+laimīgs
+uz veselība
+veselība
+novēlēt tavs labs veselība
+sasniegt darbs
+novēlēt sasniegt dzīve
+sasniegt mērķis
+es tas ļoti vērts
+vērts tas
+
+mans ir prieks
+mans žēl nav prieks
+vai viņš ir prieks
+vai viņš ir prieks
+es esmu labs
+es esmu slikts
+es esmu laimīgs
+es esmu laimīgs
+mans patikt [NAME]
+mans nepatikt [NAME]
+mans viņš nepatikt
+mans viņš nepatikt
+es viņš patikt
+es viņš patikt
+es viņš nepatikt
+es viņš nepatikt
+kāds tu esmu
+vai [NAME] ir labs
+vai [NAME] ir labs
+vai [NAME] ir slikts
+vai [NAME] ir slikts
+[NAME] ir ļoti labs
+[NAME] ir ļoti slikts
+es esmu prieks
+es esmu bēdīgs
+es neesmu prieks
+es neesmu ļoti prieks
+es neesmu bēdīgs
+es neesmu ļoti bēdīgs
+viņš nav laimīgs
+viņš nav laimīgs
+vai tu esmu bēdīgs
+vai jūs esmu prieks
+kāpēc
+kāpēc tu esmu bēdīgs
+kāpēc jūs esmu bēdīgs
+[NAME] ir prieks
+[NAME] ir bēdīgs
+viņš ir laimīgs
+viņš ir laimīgs
+viņš nav ļoti laimīgs cilvēks
+mans ir būt laimīgs
+mans ir būt prieks
+es gribēt būt laimīgs
+es gribēt būt ļoti prieks
+mēs esmu laimīgs
+mēs esmu bēdīgs
+mēs esmu prieks
+viņi ir prieks un laimīgs
+viņi ir laimīgs un prieks
+viņš nav bēdīgs
+
+pienākt pie es
+vai jūs esmu satraukums
+vai tu esmu satraukums
+nē satraukums
+nē satraukums viss ir labs
+galvenais ir nē satraukums
+tikai nē satraukums
+gaidīt
+gaidīt mans
+ko tu darīt
+ko mēs darīt
+ko viņš darīt
+jā
+jā labs
+es paldies tu
+paldies jā
+paldies jā
+piedot jā
+jā es gribēt
+jā es zināt
+vai tu esmu [NAME]
+jā es esmu [NAME]
+nē
+nē slikts
+paldies nē
+piedot nē
+paldies nē
+piedot piemēram kā
+es piedot
+nē es negribēt
+nē es nezināt
+nē es nezināt [NAME]
+nē es neesmu [NAME]
+mans nav
+mans ir
+kas tas ir
+kas tas varēt būt
+vai tas ir
+vai tu zināt
+vai jūs zināt
+vai jūs daudz zināt
+es zināt
+es nezināt
+es zināt nedaudz
+es daudz nezināt
+es nezināt kas tas ir
+vai tu varēt runāt
+vai jūs nevarēt runāt
+viņš runāt
+viņš runāt
+lūdzu runāt
+lūdzu runāt ātrs
+lūdzu runāt lēns
+jūs runāt ātrs
+jūs runāt lēns
+viņš ļoti ātrs runāt
+viņš nedaudz runāt
+viņš daudz runāt
+viņš nedaudz runāt
+viņš teikt
+ko tu teikt
+ko [NAME] teikt
+teikt lūdzu
+ko viņš teikt
+ko mans teikt
+ko mums teikt
+mēs tu jau teikt
+gan viņš teikt gan es teikt
+viņš daudz teikt
+piemēram
+piemēram kā
+uzmanība
+īpašs uzmanība
+tikai uzmanība
+lūdzu uzmanība
+šausmas
+šausmas
+nekas šausmas
+nekas šausmas
+nekas šausmas nav notikt
+žēl nevarēt es
+žēl
+žēl
+mans ir jūs žēl
+es tu žēl
+negribēt žēl
+es tu žēl
+žēl mans
+tas nekas
+nekas
+tad jau nekas
+nekas slikts
+neko nevarēt darīt
+tu pats
+pats cilvēki
+viss labs
+paldies viss labs
+gulēt salds labs nakts
+salds miegs labs nakts
+paldies labs nakts
+labs nakts
+labs nakts [NAME]
+paldies un uz_redzēšanos
+uz_redzēšanos 
+uz_redzēšanos [NAME]
+laimīgs
+laimīgs [NAME]
+prieks tu tikties
+labs tad tikties vēlāk
+2 cilvēki tikties
+tikties atā
+atā tikties vēlāk
+labs atā
+atā [NAME]
+paldies un atā
