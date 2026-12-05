@@ -12,7 +12,6 @@ lemma_db.sqlite
 publications/
 
 # --- Claude, editor, Python ---
-CLAUDE.md
 .claude/
 .vscode/
 __pycache__/
@@ -28,7 +27,3 @@ tools/proposals_collision_fix.json
 
 # --- Derived cache, rebuilt automatically from the Tēzaurs XML on first run ---
 tools/xml_index_cache.json
-
-# --- Third-party / stray files ---
-tools/WordNet_vadlīnijas.pdf
-tools/handbook-eng.html
