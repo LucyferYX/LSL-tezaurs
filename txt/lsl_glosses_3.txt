@@ -128,16 +128,17 @@ nē mums nav
 cepure šalle zeķe un cimds šūt pakalpojums
 šūt darbnīca
 
-liels glīts glezna
+liels glīts gleznot lapa_papīrs
 mans ļoti patikt gleznot
 es esmu gleznot cilvēks
 latvija nav daudz gleznot cilvēki
-paņemt tas skaists glezna
-gleznot cilvēks gleznot glezna
+paņemt tas skaists gleznot lapa_papīrs
+gleznot cilvēks gleznot gleznot lapa_papīrs
 viņš parasts gleznot savs darbnīca
-mans glezna parasts ir lēts
-tas glezna ir ļoti dārgs
-es meklēt tas tumšs glezna gleznot cilvēks
+mans gleznot lapa_papīrs parasts ir lēts
+tas gleznot lapa_papīrs ir ļoti dārgs
+es meklēt tas tumšs gleznot lapa_papīrs gleznot cilvēks
+gleznot cilvēks gleznot gleznot lapa_papīrs
 
 mans ir sports nodarboties
 kāds ir tavs mīļš sports veids
